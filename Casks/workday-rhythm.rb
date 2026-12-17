@@ -1,6 +1,6 @@
 cask "workday-rhythm" do
-  version "0.2.0,41973a786b752e03348cf1940cac5e8ec2e87b00"
-  sha256 "e018f774d7bb7809e06988a6d5426c6d9aabd5d2467f0b014aaa5b35c6312a3e"
+  version "0.3.0,e9fac50b996a2647c65cb76b7f6d0681070678a5"
+  sha256 "c77320a25431a3bd0740bbedc6fdb4c2099a9e747545366463fc5ba18d6ad449"
 
   url "https://github.com/webcane/workday-rhythm/releases/download/v#{version.csv.first}/Workday-Rhythm.zip"
   name "Workday Rhythm"
